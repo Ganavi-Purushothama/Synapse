@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Synapse - Brane OS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Space Grotesk', sans-serif;
+      background-color: #020617; /* Solid Dark Navy */
+      color: #f8fafc;
+      margin: 0;
+      overflow: hidden;
+    }
+    .glass {
+      background: #0f172a; /* Solid Slate */
+      border: 1px solid #1e293b; /* High-contrast border */
+    }
+    .accent-border {
+      border: 1px solid rgba(79, 70, 229, 0.4);
+    }
+    .neon-text {
+      color: #818cf8;
+      text-shadow: none; /* Removed blur glow for solid look */
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 3px;
+    }
+    .exp-bar {
+      background: #1e293b;
+    }
+    .exp-fill {
+      background: #4f46e5;
+    }
+    /* Structured UI elements */
+    .card-solid {
+      background: #0f172a;
+      border: 1px solid #1e293b;
+      transition: all 0.2s ease;
+    }
+    .card-solid:hover {
+      border-color: #334155;
+      background: #1e293b;
+    }
+    .info-badge {
+      font-size: 8px;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "d3": "https://esm.sh/d3@^7.9.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

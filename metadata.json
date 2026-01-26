@@ -1,0 +1,9 @@
+
+{
+  "name": "Synapse",
+  "description": "A collaborative AI second brain that captures, summarizes, and links knowledge across PDFs, images, audio, and web links.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
